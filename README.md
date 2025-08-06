@@ -1,6 +1,6 @@
 <header>
   
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=000000&background=00000015&center=true&vCenter=true&width=435&lines=Welcome+to+my+profile;Hey+there+!!+Let's+Connect++%F0%9F%98%89)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Open+Sans&size=23&pause=1000&color=FFA23C&vCenter=true&width=435&lines=Welcome+to+my+profile;Hey+there!!+Let's+Connect++%F0%9F%98%89)](https://git.io/typing-svg)
 </header>
 
 ## Hey there! <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="25px">, I'm Rishabh Singh Bisht.
